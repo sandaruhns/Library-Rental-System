@@ -30,6 +30,8 @@ EMAIL_USER=your_email@gmail.com
 EMAIL_PASS=your_gmail_app_password
 
 
+
+
 ### 3. Seed the Database
 
 Run the following command inside the backend folder:
@@ -42,9 +44,9 @@ This will insert the initial 20 sample books into the MongoDB database.
 
 ### 4. Start the Backend Server
 
-```bash
+bash,
 npm run dev
-```
+
 
 
 ### 5. Frontend Setup
